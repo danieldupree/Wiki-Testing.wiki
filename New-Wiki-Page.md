@@ -1,0 +1,1 @@
+This isn't the home page for the wiki
